@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raees Ul Mujtaba — Data Scientist & ML Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="nav-logo">R<span class="accent">.</span>M</span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certs</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span class="dot"></span> Available for opportunities</p>
+      <h1 class="hero-name">Raees Ul<br /><span class="name-accent">Mujtaba</span></h1>
+      <p class="hero-role">Data Scientist <span class="slash">/</span> Machine Learning Engineer</p>
+      <p class="hero-bio">BS Artificial Intelligence student turning messy data into meaningful models. Passionate about building intelligent systems that solve real-world problems.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+      <div class="hero-links">
+        <a href="https://linkedin.com/in/raees-ul-mujtaba" target="_blank" rel="noopener" class="social-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/raeeszada" target="_blank" rel="noopener" class="social-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">About</span>
+        <h2>Driven by data,<br />guided by curiosity</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a 6th-semester BS Artificial Intelligence student at <strong>National Textile University</strong>, with a CGPA of 3.01. My passion lies at the intersection of data science and real-world problem solving — from scraping and cleaning raw datasets to engineering predictive models that deliver tangible impact.</p>
+          <p>As an Instructor Assistant intern for <em>Introduction to ICT</em>, I developed my communication and teamwork skills while supporting students through complex technical concepts. I'm eager to bring that same dedication to a professional team.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">4</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">3.01</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="card-inner">
+            <p class="card-mono">raees@portfolio:~$</p>
+            <p class="card-mono typing">whoami</p>
+            <div class="card-output">
+              <p><span class="key">name</span>: Raees Ul Mujtaba</p>
+              <p><span class="key">role</span>: Data Scientist / ML Engineer</p>
+              <p><span class="key">university</span>: NTU Faisalabad</p>
+              <p><span class="key">semester</span>: 6th (AI)</p>
+              <p><span class="key">location</span>: Lahore, Pakistan</p>
+              <p><span class="key">status</span>: <span class="available">open to work ✓</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Skills</span>
+        <h2>Technical toolkit</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3 class="skill-group-title">Languages</h3>
+          <div class="skill-tags">
+            <span class="tag tag-lang">Python</span>
+            <span class="tag tag-lang">C++</span>
+            <span class="tag tag-lang">C#</span>
+            <span class="tag tag-lang">JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Data & ML</h3>
+          <div class="skill-tags">
+            <span class="tag tag-ml">Machine Learning</span>
+            <span class="tag tag-ml">Data Science</span>
+            <span class="tag tag-ml">Deep Learning</span>
+            <span class="tag tag-ml">Data Analytics</span>
+            <span class="tag tag-ml">Data Visualization</span>
+            <span class="tag tag-ml">Data Scraping</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Engineering</h3>
+          <div class="skill-tags">
+            <span class="tag tag-eng">Database</span>
+            <span class="tag tag-eng">Data Structures</span>
+            <span class="tag tag-eng">OOP</span>
+            <span class="tag tag-eng">Python Programming</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Projects</span>
+        <h2>What I've built</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-top">
+            <span class="project-duration">4 months</span>
+            <div class="project-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+          </div>
+          <h3 class="project-title">ML-Based Austria Study Consultancy System</h3>
+          <p class="project-desc">A machine learning system designed to assist students in navigating study abroad options in Austria — leveraging predictive models to match profiles with programs and institutions.</p>
+          <div class="project-tags">
+            <span>Python</span><span>Machine Learning</span><span>Data Analysis</span>
+          </div>
+        </div>
+
+        <div class="project-card project-card--featured">
+          <div class="project-top">
+            <span class="project-duration">2 months</span>
+            <div class="project-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </div>
+          </div>
+          <h3 class="project-title">E-Commerce & Recommendation Systems</h3>
+          <p class="project-desc">Built a recommendation engine for an e-commerce platform, applying collaborative filtering and content-based techniques to personalize product suggestions and drive engagement.</p>
+          <div class="project-tags">
+            <span>Python</span><span>Recommendation Systems</span><span>ML</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <span class="project-duration">1 month</span>
+            <div class="project-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+          </div>
+          <h3 class="project-title">Hostel Management System</h3>
+          <p class="project-desc">A complete hostel management application handling room allocation, student records, billing, and occupancy tracking — built with a robust database backend.</p>
+          <div class="project-tags">
+            <span>Database</span><span>OOP</span><span>C#</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Certifications</span>
+        <h2>Verified learning</h2>
+      </div>
+      <div class="certs-grid">
+
+        <a href="https://coursera.org/verify/C6EXA0CX5X32" target="_blank" rel="noopener" class="cert-card">
+          <div class="cert-issuer">IBM</div>
+          <h4 class="cert-title">What Is Data Science</h4>
+          <p class="cert-date">July 19, 2025</p>
+          <span class="cert-verify">Verify ↗</span>
+        </a>
+
+        <a href="https://coursera.org/verify/E97QSE1ZXOTG" target="_blank" rel="noopener" class="cert-card">
+          <div class="cert-issuer">Sungkyunkwan University</div>
+          <h4 class="cert-title">Machine Learning Basics</h4>
+          <p class="cert-date">July 19, 2025</p>
+          <span class="cert-verify">Verify ↗</span>
+        </a>
+
+        <a href="https://coursera.org/verify/19A3U1OERDIB" target="_blank" rel="noopener" class="cert-card cert-card--highlight">
+          <div class="cert-issuer">Stanford Online</div>
+          <h4 class="cert-title">Supervised ML: Regression & Classification</h4>
+          <p class="cert-date">July 20, 2025</p>
+          <span class="cert-verify">Verify ↗</span>
+        </a>
+
+        <a href="https://coursera.org/verify/LIBUOCUB95XE" target="_blank" rel="noopener" class="cert-card">
+          <div class="cert-issuer">University of Washington</div>
+          <h4 class="cert-title">ML Foundations: A Case Study Approach</h4>
+          <p class="cert-date">July 23, 2025</p>
+          <span class="cert-verify">Verify ↗</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Experience</span>
+        <h2>Where I've contributed</h2>
+      </div>
+      <div class="exp-timeline">
+        <div class="exp-item">
+          <div class="exp-left">
+            <span class="exp-duration">4 months</span>
+          </div>
+          <div class="exp-connector">
+            <div class="exp-dot"></div>
+            <div class="exp-line"></div>
+          </div>
+          <div class="exp-right">
+            <h3 class="exp-title">Instructor Assistant</h3>
+            <p class="exp-company">National Textile University Faisalabad</p>
+            <p class="exp-desc">Supported students as an intern for Introduction to ICT, assisted with course tasks, grading, and student guidance. Built confidence in communication, teaching, and teamwork within an academic environment.</p>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-left">
+            <span class="exp-duration">2023 – Present</span>
+          </div>
+          <div class="exp-connector">
+            <div class="exp-dot exp-dot--active"></div>
+          </div>
+          <div class="exp-right">
+            <h3 class="exp-title">BS Artificial Intelligence</h3>
+            <p class="exp-company">National Textile University · CGPA 3.01</p>
+            <p class="exp-desc">6th semester student specializing in AI, machine learning, data science, and software engineering foundations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="section-header">
+          <span class="section-label">Contact</span>
+          <h2>Let's work together</h2>
+          <p class="contact-sub">I'm actively looking for internships and junior roles in data science and machine learning. If you're building something interesting, let's talk.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:raeesulmujtaba@gmail.com" class="contact-item">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">Email</p>
+              <p class="contact-value">raeesulmujtaba@gmail.com</p>
+            </div>
+          </a>
+          <a href="tel:+923041033943" class="contact-item">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">Phone</p>
+              <p class="contact-value">+92 304 1033943</p>
+            </div>
+          </a>
+          <a href="https://linkedin.com/in/raees-ul-mujtaba" target="_blank" rel="noopener" class="contact-item">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">LinkedIn</p>
+              <p class="contact-value">raees-ul-mujtaba</p>
+            </div>
+          </a>
+          <a href="https://github.com/raeeszada" target="_blank" rel="noopener" class="contact-item">
+            <div class="contact-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </div>
+            <div>
+              <p class="contact-label">GitHub</p>
+              <p class="contact-value">raeeszada</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Raees Ul Mujtaba · Built with intention</p>
+      <p class="footer-location">📍 Lahore, Pakistan</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
